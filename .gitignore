@@ -1,0 +1,9 @@
+# Database file - unique to each user's local setup, should not be tracked
+students.db
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# VS Code settings (optional)
+.vscode/
